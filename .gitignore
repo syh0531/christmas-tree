@@ -1,0 +1,24 @@
+# 依赖 / 构建产物
+node_modules/
+/dist/
+/build/
+
+# IDE / 工具产物（不入库）
+.codeartsdoer/
+.merkle-snapshot.json
+.vscode/
+.idea/
+
+# 本地临时文件
+*.bak
+*.bak.*
+_*.py
+_*.mjs
+server_run.log
+.chrome-profile/
+
+# 系统 / 日志
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

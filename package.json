@@ -1,0 +1,25 @@
+{
+  "name": "shiguang-christmas-tree",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "拾光圣诞 · 3D 手势粒子圣诞树：摄像头手势隔空互动，纯前端、本地渲染、照片不上传。",
+  "keywords": [
+    "christmas",
+    "three.js",
+    "mediapipe",
+    "hand-gesture",
+    "particles",
+    "webgl",
+    "christmas-tree",
+    "gesture-recognition"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node serve.mjs 8083",
+    "serve": "node serve.mjs"
+  }
+}

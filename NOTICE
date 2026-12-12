@@ -1,0 +1,18 @@
+本仓库使用了以下第三方开源组件，遵循其各自许可证。再分发时请一并保留相应版权与许可声明。
+
+1) three.js
+   License: MIT
+   Source:  https://github.com/mrdoob/three.js
+   位置:    vendor/three/
+
+2) MediaPipe Tasks Vision (@mediapipe/tasks-vision)
+   License: Apache License 2.0
+   Source:  https://github.com/google-ai-edge/mediapipe
+   位置:    vendor/mediapipe/
+
+3) Hand Landmarker 预训练模型 (hand_landmarker.task)
+   Source:  Google MediaPipe (https://developers.google.com/mediapipe)
+   License: Apache License 2.0
+   位置:    public/models/hand_landmarker.task
+
+各组件版权归其各自作者所有。
