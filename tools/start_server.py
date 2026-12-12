@@ -190,8 +190,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--root",
         type=Path,
-        default=Path(__file__).resolve().parent,
-        help="网站根目录（默认为本脚本所在目录）",
+        default=Path(__file__).resolve().parent.parent,
+        help="网站根目录（默认为本脚本上级目录）",
     )
     parser.add_argument("--port", type=int, default=5173, help="首选监听端口（默认 5173）")
     parser.add_argument("--no-open", action="store_true", help="启动后不自动打开浏览器")

@@ -5,7 +5,7 @@ import path from 'node:path';
 import { exec } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ARGS = process.argv.slice(2);
 const START_PORT = Number(ARGS.find((a) => /^\d+$/.test(a)) || 8083);
 const NO_OPEN = ARGS.includes('--no-open');

@@ -37,16 +37,21 @@ Click **Enable Gestures** (top‑right) and allow camera access.
 
 ```
 index.html                Page / entry
-christmas.css             UI styles (warm copy theme)
-app.bundle.js             Main app (build artifact: scene / particles / gestures / UI)
-hand-worker.bundle.js     Gesture Web Worker (build artifact)
+assets/
+  christmas.css           UI styles (warm copy theme)
+  app.bundle.js           Main app (build artifact: scene / particles / gestures / UI)
+  hand-worker.bundle.js   Gesture Web Worker (build artifact)
+  favicon.svg             Site icon
+public/
+  models/hand_landmarker.task   Gesture model
+vendor/
+  three/                  Three.js
+  mediapipe/              MediaPipe Tasks Vision runtime (WASM)
+tools/
+  serve.mjs               Local static server (Node)
+  start_server.py         Local server (Python; supports offline photo saving)
+  启动拾光圣诞.bat       Windows one-click launcher
 custom-config.json        Offline config (title / theme / photos)
-favicon.svg               Site icon
-public/models/hand_landmarker.task   Gesture model
-vendor/three/             Three.js
-vendor/mediapipe/         MediaPipe Tasks Vision runtime (WASM)
-serve.mjs                 Local static server (Node)
-start_server.py           Local server (Python; supports offline photo saving)
 ```
 
 > `app.bundle.js` and `hand-worker.bundle.js` are bundled/minified artifacts (identifiers are `_0x…`). For further development you can rebuild readable sources on top of `three` / `mediapipe`.
@@ -56,11 +61,11 @@ start_server.py           Local server (Python; supports offline photo saving)
 Camera requires **https or localhost**. Either:
 
 ```bash
-node serve.mjs           # or: npm start  → http://127.0.0.1:8083
-python start_server.py   # Python version; offline version can save photos into custom-config.json
+node tools/serve.mjs           # or: npm start  → http://127.0.0.1:8083
+python tools/start_server.py   # Python version; offline version can save photos into custom-config.json
 ```
 
-On Windows you can just double‑click `启动拾光圣诞.bat`.
+On Windows you can just double‑click `tools/启动拾光圣诞.bat`.
 
 ## ☁️ Deploy to GitHub Pages
 

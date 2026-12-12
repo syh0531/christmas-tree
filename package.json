@@ -19,7 +19,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "start": "node serve.mjs 8083",
-    "serve": "node serve.mjs"
+    "start": "node tools/serve.mjs 8083",
+    "serve": "node tools/serve.mjs"
   }
 }

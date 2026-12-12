@@ -38,17 +38,21 @@
 
 ```
 index.html                页面结构与入口
-christmas.css             界面样式（含暖色文案主题）
-app.bundle.js             主程序（打包产物：场景 / 粒子 / 手势分发 / UI）
-hand-worker.bundle.js     手势识别 Web Worker（打包产物）
+assets/
+  christmas.css           界面样式（含暖色文案主题）
+  app.bundle.js           主程序（打包产物：场景 / 粒子 / 手势分发 / UI）
+  hand-worker.bundle.js   手势识别 Web Worker（打包产物）
+  favicon.svg             站点图标
+public/
+  models/hand_landmarker.task  手势识别模型
+vendor/
+  three/                  Three.js 库
+  mediapipe/              MediaPipe Tasks Vision 运行时 (WASM)
+tools/
+  serve.mjs               本地静态服务器（Node）
+  start_server.py         本地服务器（Python，支持离线保存照片）
+  启动拾光圣诞.bat        Windows 一键启动
 custom-config.json        离线版配置（标题 / 主题 / 照片）
-favicon.svg               站点图标
-public/models/hand_landmarker.task   手势识别模型
-vendor/three/             Three.js 库
-vendor/mediapipe/         MediaPipe Tasks Vision 运行时 (WASM)
-serve.mjs                 本地静态服务器（Node）
-start_server.py           本地服务器（Python，支持离线保存照片）
-启动拾光圣诞.bat          Windows 一键启动
 ```
 
 > `app.bundle.js` 与 `hand-worker.bundle.js` 为打包/压缩产物，内部变量名为 `_0x…`。如需二次开发，可基于 `three` / `mediapipe` 自行重构为可读源码。
@@ -58,11 +62,11 @@ start_server.py           本地服务器（Python，支持离线保存照片）
 摄像头需要 **https 或 localhost** 环境。任选其一：
 
 ```bash
-node serve.mjs           # 或 npm start，默认 http://127.0.0.1:8083
-python start_server.py   # Python 版；本地版支持把照片写入 custom-config.json
+node tools/serve.mjs           # 或 npm start，默认 http://127.0.0.1:8083
+python tools/start_server.py   # Python 版；本地版支持把照片写入 custom-config.json
 ```
 
-Windows 用户可直接双击 `启动拾光圣诞.bat`。
+Windows 用户可直接双击 `tools/启动拾光圣诞.bat`。
 
 ## ☁️ 部署到 GitHub Pages
 
@@ -102,4 +106,4 @@ Windows 用户可直接双击 `启动拾光圣诞.bat`。
 
 ## 🤝 贡献
 
-欢迎 Issue / PR。提交前请确保本地 `node serve.mjs` 能正常预览，并尽量在真机（含移动端）验证手势与渲染效果。
+欢迎 Issue / PR。提交前请确保本地 `node tools/serve.mjs` 能正常预览，并尽量在真机（含移动端）验证手势与渲染效果。

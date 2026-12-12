@@ -3272,7 +3272,7 @@ var Ut = class {
 async function no() {
   let _0x48ec05;
   try {
-    _0x48ec05 = await import("./vendor/mediapipe/vision_bundle.mjs");
+    _0x48ec05 = await import("../vendor/mediapipe/vision_bundle.mjs");
   } catch {
     throw new Error("未找到本地手势识别运行库（vendor/mediapipe），请联网后重新运行部署脚本以自动补全手势模型。");
   }
