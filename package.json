@@ -15,6 +15,11 @@
     "gesture-recognition"
   ],
   "license": "MIT",
+  "homepage": "https://syh0531.github.io/christmas-tree/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/syh0531/christmas-tree.git"
+  },
   "engines": {
     "node": ">=18"
   },

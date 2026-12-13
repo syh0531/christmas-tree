@@ -17,6 +17,12 @@ _*.mjs
 server_run.log
 .chrome-profile/
 
+# 本地服务器运行时文件
+.server.json
+*.json.tmp
+__pycache__/
+*.pyc
+
 # 系统 / 日志
 .DS_Store
 Thumbs.db

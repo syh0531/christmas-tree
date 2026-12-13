@@ -4604,7 +4604,7 @@ async function Mi(_0x9723dc) {
 async function vi() {
   let _0x63358d = {};
   try {
-    let _0x444eda = await fetch("/custom-config.json", {
+    let _0x444eda = await fetch("./custom-config.json", {
       cache: "no-store"
     });
     if (_0x444eda.ok) {
